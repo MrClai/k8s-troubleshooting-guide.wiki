@@ -71,4 +71,4 @@ kubectl get pod <pod> -n <namespace> -o yaml
 - [[Quick Reference]] - Все команды
 - [[Troubleshooting Guide]] - Полное руководство
 
-**https://github.com/MrClai/k8s-troubleshooting-guide.wiki.git**
+**[[https://github.com/MrClai/k8s-troubleshooting-guide.wiki.git]]**
