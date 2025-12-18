@@ -68,4 +68,4 @@ kubectl exec -it <pod> -n <namespace> -- /bin/sh
 
 ## 📝 Навигация
 
-[[Quick Start]] • [[Troubleshooting Gui
+[[Quick Start]] • [[Troubleshooting Guide]] • [[Real Examples]] • [[Quick Reference]] • [[Pod States]] • [[Network Troubleshooting]] • [[Resources and Limits]] • [[SOS Commands]]
